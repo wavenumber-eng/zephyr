@@ -172,7 +172,7 @@ manifest:
         - hal
     - name: hal_espressif
       remote: wavenumber
-      revision: fdccb443f1b524cc0c8a3d03a6b763e921cd362e
+      revision: d84ff5ad363db6416c78e6b151b22e28077a7480
       path: modules/hal/espressif
       west-commands: west/west-commands.yml
       groups:
